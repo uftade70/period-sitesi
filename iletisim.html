@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İletişim — period.</title>
+<meta name="description" content="period. ile iletişim: soru, sipariş ve abonelik için mesaj formu.">
+<link rel="stylesheet" href="css/period.css">
+<link rel="stylesheet" href="css/sayfa-kurumsal.css">
+</head>
+<body>
+<!-- BAŞLIK BAŞLA -->
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div class="duyuru-cubugu">
+  250 TL ve üzeri ücretsiz kargo · Döngüne göre abonelik
+</div>
+<header class="baslik">
+  <div class="kap baslik-ic">
+    <a class="logo" href="index.html" aria-label="period. — ana sayfa">period.</a>
+    <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html#cesitler">Çeşitler</a></li>
+        <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+        <li><a href="abonelik.html">Abonelik</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sss.html">SSS</a></li>
+      </ul>
+    </nav>
+    <div class="baslik-sag">
+      <button class="menu-dugme" id="menu-dugme" type="button" data-menu-ac aria-expanded="false" aria-controls="ana-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <span class="menu-yazi">Menü</span><span class="sr"> menüyü aç ya da kapat</span>
+      </button>
+      <button class="sepet-dugme" id="sepet-dugme" type="button" data-sepet-ac aria-expanded="false" aria-controls="sepet-cekmece" aria-label="Sepet, 0 ürün">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="sepet-yazi">Sepet</span>
+        <span class="rozet" data-sepet-rozet aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- BAŞLIK BİTİR -->
+
+<main id="icerik">
+  <section class="sayfa-bas" aria-labelledby="sayfa-baslik">
+    <div class="kap">
+      <nav class="kirinti" aria-label="Konum">
+        <ol>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><span aria-current="page">İletişim</span></li>
+        </ol>
+      </nav>
+      <p class="etiket">İletişim</p>
+      <h1 id="sayfa-baslik">Bize <em>yaz.</em></h1>
+      <p class="ozet">Siparişin, aboneliğin ya da kurabiyelerimiz hakkında bir sorun varsa yaz. Önce <a href="sss.html">sık sorulanlara</a> göz atmak isteyebilirsin.</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="iletisim-formu" aria-labelledby="form-baslik">
+    <div class="kap iletisim-izgara">
+      <div class="iletisim-form">
+        <h2 id="form-baslik">Mesaj <em>gönder.</em></h2>
+        <form data-form data-tamam="#iletisim-tesekkur">
+          <div class="form-izgara">
+            <div class="alan"><label for="il-ad">Adın</label>
+              <input id="il-ad" name="ad" required autocomplete="name" aria-describedby="il-ad-hata">
+              <p class="alan-hata" id="il-ad-hata" role="alert"></p></div>
+            <div class="alan"><label for="il-eposta">E-posta</label>
+              <input id="il-eposta" name="eposta" type="email" required autocomplete="email" aria-describedby="il-eposta-hata">
+              <p class="alan-hata" id="il-eposta-hata" role="alert"></p></div>
+            <div class="alan tam-satir"><label for="il-konu">Konu</label>
+              <select id="il-konu" name="konu" required aria-describedby="il-konu-hata">
+                <option value="">Bir konu seç</option>
+                <option value="siparis">Sipariş</option>
+                <option value="kargo-iade">Kargo ve iade</option>
+                <option value="abonelik">Abonelik</option>
+                <option value="urun">Ürün ve içerik</option>
+                <option value="diger">Diğer</option>
+              </select>
+              <p class="alan-hata" id="il-konu-hata" role="alert"></p></div>
+            <div class="alan tam-satir"><label for="il-mesaj">Mesajın</label>
+              <textarea id="il-mesaj" name="mesaj" required minlength="10" aria-describedby="il-mesaj-hata il-mesaj-yardim"></textarea>
+              <p class="yardim" id="il-mesaj-yardim">En az 10 karakter. Sağlıkla ilgili kişisel bilgi yazmana gerek yok.</p>
+              <p class="alan-hata" id="il-mesaj-hata" role="alert"></p></div>
+          </div>
+          <p class="kucuk">Mesajındaki kişisel veriler, talebini yanıtlamak için <a href="yasal/kvkk.html">KVKK Aydınlatma Metni</a> kapsamında işlenir.</p>
+          <button class="dugme" type="submit">Gönder</button>
+        </form>
+        <p class="tesekkur" id="iletisim-tesekkur" tabindex="-1" hidden>Teşekkürler, mesajın bize ulaştı.<small>Hafta içi 09.00–18.00 arasında, en kısa sürede e-postayla dönüyoruz.</small></p>
+      </div>
+
+      <aside class="iletisim-kart" aria-labelledby="bilgi-baslik">
+        <h2 id="bilgi-baslik">İletişim <em>bilgileri.</em></h2>
+        <dl class="iletisim-bilgi">
+          <div><dt>E-posta</dt><dd><a href="mailto:merhaba@periodkurabiye.com.tr">merhaba@periodkurabiye.com.tr</a></dd></div>
+          <div><dt>Telefon</dt><dd><a href="tel:+908500000000">0850 000 00 00</a></dd></div>
+          <div><dt>Instagram</dt><dd>@periodkurabiye</dd></div>
+          <div><dt>Adres</dt><dd>Kadıköy, İstanbul</dd></div>
+          <div><dt>Çalışma saatleri</dt><dd>Hafta içi 09.00–18.00</dd></div>
+          <div><dt>Unvan</dt><dd>period. Gıda Ticaret Ltd. Şti.</dd></div>
+          <div><dt>KVKK başvuruları</dt><dd><a href="mailto:kvkk@periodkurabiye.com.tr">kvkk@periodkurabiye.com.tr</a></dd></div>
+        </dl>
+        <p class="kucuk">Sipariş ya da abonelikle ilgili yazıyorsan sipariş numaranı (ör. PRD-482193) mesaja eklemen işimizi kolaylaştırır.</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<!-- ALT BİLGİ BAŞLA -->
+<footer class="alt">
+  <div class="kap">
+    <div class="alt-izgara">
+      <div>
+        <a class="logo" href="index.html">period.</a>
+        <p class="alt-slogan" lang="en">It’s that time, Have a cookie.</p>
+        <p class="alt-tanim">Regl konforu için magnezyumla zenginleştirilmiş, bitkili fonksiyonel kurabiye.</p>
+      </div>
+      <nav aria-labelledby="alt-alisveris">
+        <h2 id="alt-alisveris">Alışveriş</h2>
+        <ul>
+          <li><a href="index.html#cesitler">Çeşitler</a></li>
+          <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+          <li><a href="abonelik.html">Abonelik</a></li>
+          <li><a href="sepet.html">Sepet</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-kurumsal">
+        <h2 id="alt-kurumsal">Kurumsal</h2>
+        <ul>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="sss.html">Sık sorulanlar</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-yasal">
+        <h2 id="alt-yasal">Yasal</h2>
+        <ul>
+          <li><a href="yasal/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="yasal/mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a></li>
+          <li><a href="yasal/on-bilgilendirme.html">Ön Bilgilendirme Formu</a></li>
+          <li><a href="yasal/iade-cayma.html">İade ve Cayma</a></li>
+          <li><a href="yasal/cerez.html">Çerez Politikası</a></li>
+        </ul>
+      </nav>
+      <div class="alt-iletisim">
+        <h2 id="alt-iletisim">İletişim</h2>
+        <address>
+          <ul>
+            <li><a href="mailto:merhaba@periodkurabiye.com.tr">merhaba@<wbr>periodkurabiye.com.tr</a></li>
+            <li><a href="tel:+908500000000">0850 000 00 00</a></li>
+            <li>Instagram: @periodkurabiye</li>
+            <li>Kadıköy, İstanbul</li>
+            <li class="alt-saat">Hafta içi 09.00–18.00</li>
+          </ul>
+        </address>
+      </div>
+    </div>
+    <ul class="alt-guven" aria-label="Alışveriş güvencesi">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg>Güvenli ödeme · 256-bit SSL</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 9.5h4l3 3.5v3.5h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>1 iş günü içinde kargoda</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg>250 TL ve üzeri ücretsiz kargo</li>
+    </ul>
+    <div class="alt-son">
+      <span>© 2026 period. Gıda Ticaret Ltd. Şti. Tüm hakları saklıdır.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEPET ÇEKMECESİ -->
+<div class="perde" id="sepet-perde" hidden></div>
+<aside class="cekmece" id="sepet-cekmece" role="dialog" aria-modal="true" aria-labelledby="sepet-baslik" hidden>
+  <div class="cekmece-bas">
+    <h2 id="sepet-baslik">Sepetin</h2>
+    <button class="kapat" type="button" data-sepet-kapat aria-label="Sepeti kapat">×</button>
+  </div>
+  <div class="cekmece-govde" data-sepet-liste></div>
+  <div class="cekmece-alt">
+    <div class="ara-toplam"><span>Ara toplam</span><strong data-sepet-ara-toplam>0,00 TL</strong></div>
+    <p class="kucuk">İndirim kodunu sepette ya da ödeme adımında girebilirsin.</p>
+    <div class="dugmeler">
+      <a class="dugme tam" href="odeme.html">Ödemeye geç</a>
+      <a class="dugme ikincil tam" href="sepet.html">Sepeti görüntüle</a>
+    </div>
+  </div>
+</aside>
+
+<div class="sr" aria-live="polite" id="duyuru"></div>
+<!-- ALT BİLGİ BİTİR -->
+
+<script src="js/period.js"></script>
+</body>
+</html>

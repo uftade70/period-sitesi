@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>period. — Döngüne göre, her ay kapında</title>
+<meta name="description" content="period.: magnezyumla zenginleştirilmiş, bitkili sandviç kurabiye. Regl döneminde keyifli bir mola; döngüne göre abonelik ve deneme kutusu.">
+<link rel="stylesheet" href="css/period.css">
+</head>
+<body>
+<!-- BAŞLIK BAŞLA -->
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div class="duyuru-cubugu">
+  250 TL ve üzeri ücretsiz kargo · Döngüne göre abonelik
+</div>
+<header class="baslik">
+  <div class="kap baslik-ic">
+    <a class="logo" href="index.html" aria-label="period. — ana sayfa">period.</a>
+    <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html#cesitler">Çeşitler</a></li>
+        <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+        <li><a href="abonelik.html">Abonelik</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sss.html">SSS</a></li>
+      </ul>
+    </nav>
+    <div class="baslik-sag">
+      <button class="menu-dugme" id="menu-dugme" type="button" data-menu-ac aria-expanded="false" aria-controls="ana-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <span class="menu-yazi">Menü</span><span class="sr"> menüyü aç ya da kapat</span>
+      </button>
+      <button class="sepet-dugme" id="sepet-dugme" type="button" data-sepet-ac aria-expanded="false" aria-controls="sepet-cekmece" aria-label="Sepet, 0 ürün">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="sepet-yazi">Sepet</span>
+        <span class="rozet" data-sepet-rozet aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- BAŞLIK BİTİR -->
+
+<main id="icerik">
+
+  <!-- KAHRAMAN: döngü halkası + abonelik çağrısı -->
+  <section class="kahraman" aria-labelledby="kahraman-baslik">
+    <div class="kap kahraman-izgara">
+      <div class="kahraman-metin">
+        <p class="etiket">Magnezyumla zenginleştirilmiş · bitkili sandviç kurabiye</p>
+        <h1 id="kahraman-baslik">Döngüne göre,<br><em>her ay kapında.</em></h1>
+        <p class="slogan" lang="en">It’s that time, Have a cookie.</p>
+        <p class="giris">Regl konforu için magnezyumla zenginleştirilmiş, bitkili fonksiyonel kurabiye. İçinde regl dönemindeki olası faydaları üzerine araştırmalar yapılmış, özenle seçilmiş bitkiler ve iki kurabiye arasında yumuşak bir krema var. Döngünü bir kez gir; paketin, tahmini başlangıcından 2–3 gün önce kapında olsun.</p>
+        <div class="dugmeler">
+          <a class="dugme" href="abonelik.html">Aboneliğini planla</a>
+          <a class="dugme ikincil" href="#cesitler">Çeşitleri keşfet</a>
+        </div>
+        <dl class="kunye">
+          <div><dt>Paket</dt><dd>8 kurabiye</dd></div>
+          <div><dt>Fiyat</dt><dd>89,00 TL</dd></div>
+          <div><dt>Magnezyum</dt><dd>112 mg</dd></div>
+        </dl>
+      </div>
+
+      <figure class="halka-kutu">
+        <div class="halka">
+          <svg id="halka-kahraman" data-halka="28" viewBox="0 0 600 600" role="img" aria-labelledby="halka-kahraman-ad"><title id="halka-kahraman-ad">Temsili 28 günlük döngü halkası: 1–5. günler regl, 25–28. günler regl öncesi; paket 26–27. günlerde kapında.</title></svg>
+          <div class="halka-merkez">
+            <img src="assets/kurabiye-limon-tarcin.png" width="502" height="502" alt="Limon & Tarçın period. kurabiyesi: arası kremalı iki kurabiye, limon dilimleri, tarçın çubukları ve melisa yaprakları">
+          </div>
+          <span class="damga dolu" aria-hidden="true">Paket, döngünden önce</span>
+        </div>
+        <figcaption>
+          <ul class="lejant">
+            <li><i class="l-regl" aria-hidden="true"></i>Regl</li>
+            <li><i class="l-once" aria-hidden="true"></i>Regl öncesi</li>
+            <li><i class="l-teslim" aria-hidden="true"></i>Paket kapında</li>
+          </ul>
+          <p class="halka-not">Temsili 28 günlük döngü. Kendi döngün için aşağıdaki planlayıcıyı kullan.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- KAYAN MALZEME ŞERİDİ (sayfada tek) -->
+  <div class="serit">
+    <p class="sr">İçimizdekiler: magnezyum, melisa, tarçın, limon, zencefil, ısırgan otu, aslan pençesi, bitter çikolata, rezene, çilek, ahududu, böğürtlen.</p>
+    <div class="serit-pencere" aria-hidden="true">
+      <div class="serit-iz">
+        <ul class="serit-grup">
+          <li>magnezyum</li><li>melisa</li><li>tarçın</li><li>limon</li><li>zencefil</li><li>ısırgan otu</li><li>aslan pençesi</li><li>bitter çikolata</li><li>rezene</li><li>çilek</li><li>ahududu</li><li>böğürtlen</li>
+        </ul>
+        <ul class="serit-grup">
+          <li>magnezyum</li><li>melisa</li><li>tarçın</li><li>limon</li><li>zencefil</li><li>ısırgan otu</li><li>aslan pençesi</li><li>bitter çikolata</li><li>rezene</li><li>çilek</li><li>ahududu</li><li>böğürtlen</li>
+        </ul>
+      </div>
+    </div>
+    <button class="serit-dur" type="button" data-serit-dur aria-pressed="false">Durdur</button>
+  </div>
+
+  <!-- 01 ÇEŞİTLER -->
+  <section class="bolum" id="cesitler" aria-labelledby="cesit-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">01 — Çeşitler</p>
+        <h2 id="cesit-baslik">Üç çeşit, <em>tek ritim.</em></h2>
+        <p class="ozet">Her biri magnezyumla zenginleştirilmiş, iki kurabiye arasında kremalı. Her pakette 8 sandviç kurabiye (96 g), 89,00 TL.</p>
+      </div>
+
+      <div class="urun-izgara">
+        <article class="urun cesit-limon" aria-labelledby="u1-ad">
+          <a class="urun-gorsel" href="cesitler/limon-tarcin.html" tabindex="-1" aria-hidden="true"><img src="assets/kurabiye-limon-tarcin.png" width="502" height="502" loading="lazy" alt=""></a>
+          <div class="urun-govde">
+            <p class="urun-no">No. 01</p>
+            <h3 id="u1-ad"><a href="cesitler/limon-tarcin.html">Limon &amp; Tarçın</a></h3>
+            <p class="urun-tanim">Limonun ferahlığı, tarçın ve zencefilin sıcaklığı; yanında melisa.</p>
+            <ul class="urun-icerik" aria-label="Öne çıkan içerikler">
+              <li>Melisa</li><li>Tarçın</li><li>Limon</li><li>Zencefil</li><li>Magnezyum</li>
+            </ul>
+            <div class="urun-alt">
+              <p class="urun-fiyat">89,00 TL<small>96 g · 8 kurabiye</small></p>
+              <button class="dugme" type="button" data-sepete-ekle="limon-tarcin">Sepete ekle<span class="sr">: Limon &amp; Tarçın</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="urun cesit-bitter" aria-labelledby="u2-ad">
+          <a class="urun-gorsel" href="cesitler/bitter-cikolata.html" tabindex="-1" aria-hidden="true"><img src="assets/kurabiye-bitter-cikolata.png" width="502" height="502" loading="lazy" alt=""></a>
+          <div class="urun-govde">
+            <p class="urun-no">No. 02</p>
+            <h3 id="u2-ad"><a href="cesitler/bitter-cikolata.html">Bitter Çikolata</a></h3>
+            <p class="urun-tanim">Yoğun bitter çikolata; ısırgan otu ve aslan pençesiyle.</p>
+            <ul class="urun-icerik" aria-label="Öne çıkan içerikler">
+              <li>Isırgan otu</li><li>Aslan pençesi</li><li>Bitter çikolata</li><li>Magnezyum</li>
+            </ul>
+            <div class="urun-alt">
+              <p class="urun-fiyat">89,00 TL<small>96 g · 8 kurabiye</small></p>
+              <button class="dugme" type="button" data-sepete-ekle="bitter-cikolata">Sepete ekle<span class="sr">: Bitter Çikolata</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="urun cesit-orman" aria-labelledby="u3-ad">
+          <a class="urun-gorsel" href="cesitler/orman-meyveli.html" tabindex="-1" aria-hidden="true"><img src="assets/kurabiye-orman-meyveli.png" width="502" height="502" loading="lazy" alt=""></a>
+          <div class="urun-govde">
+            <p class="urun-no">No. 03</p>
+            <h3 id="u3-ad"><a href="cesitler/orman-meyveli.html">Orman Meyveli</a></h3>
+            <p class="urun-tanim">Çilek, ahududu ve böğürtlen; rezenenin hafif anason notasıyla.</p>
+            <ul class="urun-icerik" aria-label="Öne çıkan içerikler">
+              <li>Rezene</li><li>Çilek</li><li>Ahududu</li><li>Böğürtlen</li><li>Magnezyum</li>
+            </ul>
+            <div class="urun-alt">
+              <p class="urun-fiyat">89,00 TL<small>96 g · 8 kurabiye</small></p>
+              <button class="dugme" type="button" data-sepete-ekle="orman-meyveli">Sepete ekle<span class="sr">: Orman Meyveli</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="urun-notu">Her pakette 8 sandviç kurabiye · paket başına 112 mg magnezyum (BRD’nin %30’u) · Tam içindekiler, besin değerleri ve alerjen bilgisi ürün sayfalarında.</p>
+    </div>
+  </section>
+
+  <!-- 02 DENEME KUTUSU (C) -->
+  <section class="bolum zemin-pudra-acik" id="deneme-kutusu" aria-labelledby="kutu-baslik">
+    <div class="kap kutu-izgara">
+      <div class="kutu-metin">
+        <p class="etiket">02 — Deneme kutusu</p>
+        <p style="margin:18px 0 0"><span class="damga">Yeni başlayanlara</span></p>
+        <h2 id="kutu-baslik">Kararsız mısın? <em>Üçünü birden dene.</em></h2>
+        <p class="ozet">Her çeşitten birer paket, tek kutuda. Favorini bul, sonra o günlere hazır ol.</p>
+        <ul class="kutu-icerik" aria-label="Kutudakiler">
+          <li class="cesit-limon"><i class="cesit-nokta" aria-hidden="true"></i>Limon &amp; Tarçın</li>
+          <li class="cesit-bitter"><i class="cesit-nokta" aria-hidden="true"></i>Bitter Çikolata</li>
+          <li class="cesit-orman"><i class="cesit-nokta" aria-hidden="true"></i>Orman Meyveli</li>
+        </ul>
+        <p class="kutu-fiyat"><span>3 × 96 g · her çeşitten 1 paket</span> <span class="fiyat-satir"><del class="fiyat-eski"><span class="sr">Ayrı ayrı alındığında </span>267,00 TL</del> <strong>239,00 TL</strong></span></p>
+        <p class="kutu-not"><span class="tasarruf">28,00 TL tasarruf</span></p>
+        <div class="dugmeler">
+          <button class="dugme" type="button" data-sepete-ekle="deneme-kutusu">Deneme kutusunu sepete ekle</button>
+          <a class="ok-bag" href="deneme-kutusu.html">Kutuyu incele</a>
+        </div>
+      </div>
+      <div class="kutu-uclu">
+        <img src="assets/kurabiye-limon-tarcin.png" width="502" height="502" loading="lazy" alt="Deneme kutusundaki Limon & Tarçın kurabiyesi">
+        <img src="assets/kurabiye-bitter-cikolata.png" width="502" height="502" loading="lazy" alt="Deneme kutusundaki Bitter Çikolata kurabiyesi">
+        <img src="assets/kurabiye-orman-meyveli.png" width="502" height="502" loading="lazy" alt="Deneme kutusundaki Orman Meyveli kurabiyesi">
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 DÖNGÜ PLANI (kısa planlayıcı + abonelik özeti) -->
+  <section class="bolum zemin-kart" id="planla" aria-labelledby="plan-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">03 — Döngü planı</p>
+        <h2 id="plan-baslik">Paketin, <em>döngünden önce</em> gelsin.</h2>
+        <p class="ozet">Son regl başlangıç tarihini ve döngü uzunluğunu gir; bir sonraki tahmini başlangıcı ve paketin kapında olması önerilen günleri hemen görelim.</p>
+      </div>
+
+      <div class="plan-izgara">
+        <form data-planlayici data-p-halka="#halka-plan" data-p-sayi="#m-sayi" data-p-yazi="#m-yazi" data-p-halka-baslik="#halka-plan-ad" autocomplete="off">
+          <div class="alan">
+            <label for="son-baslangic">Son regl başlangıç tarihin</label>
+            <input type="date" id="son-baslangic" name="son-baslangic" data-p-tarih aria-describedby="plan-hata">
+          </div>
+          <div class="alan">
+            <label for="dongu-uzunluk">Döngü uzunluğu (gün)</label>
+            <input type="number" id="dongu-uzunluk" name="dongu-uzunluk" data-p-uzunluk value="28" min="21" max="45" step="1" inputmode="numeric" aria-describedby="uzunluk-yardim plan-hata">
+            <p class="yardim" id="uzunluk-yardim">Varsayılan 28 gün; kendi ortalamanı yazabilirsin (21–45).</p>
+          </div>
+          <p class="hata" id="plan-hata" data-p-hata role="alert"></p>
+          <button class="dugme" type="submit">Hesapla</button>
+
+          <dl class="sonuc" aria-live="polite">
+            <div><dt>Sonraki tahmini başlangıç</dt><dd class="vurgu" data-p-sonraki>—</dd></div>
+            <div><dt>Paketin kapında olması önerilen</dt><dd data-p-teslim>—</dd></div>
+            <div><dt>Bugün</dt><dd data-p-bugun>—</dd></div>
+          </dl>
+          <p class="sonuc-ek" data-p-ek aria-live="polite"></p>
+          <p class="tahmin-notu"><strong>Bu bir tahmindir.</strong> Döngüler aydan aya değişebilir. Tarih yalnız bu tarayıcıda hesaplanır ve saklanmaz.</p>
+        </form>
+
+        <figure class="plan-halka">
+          <div class="halka">
+            <svg id="halka-plan" viewBox="0 0 600 600" role="img" aria-labelledby="halka-plan-ad"><title id="halka-plan-ad">Senin döngün: tarih girildiğinde güncellenir.</title></svg>
+            <div class="halka-merkez sayac" aria-hidden="true">
+              <div><span class="merkez-sayi" id="m-sayi">28</span><span class="merkez-yazi" id="m-yazi">günlük döngü</span></div>
+            </div>
+          </div>
+          <figcaption>
+            <ul class="lejant">
+              <li><i class="l-regl" aria-hidden="true"></i>Regl (temsili 5 gün)</li>
+              <li><i class="l-once" aria-hidden="true"></i>Regl öncesi</li>
+              <li><i class="l-teslim" aria-hidden="true"></i>Paket kapında</li>
+              <li><i class="l-bugun" aria-hidden="true"></i>Bugün</li>
+            </ul>
+          </figcaption>
+        </figure>
+      </div>
+
+      <aside class="abonelik-ozet" aria-labelledby="abonelik-ozet-baslik">
+        <div>
+          <p class="etiket">Abonelik</p>
+          <h3 id="abonelik-ozet-baslik">Döngüne göre, <em>her ay kapında.</em></h3>
+          <p>Her döngüde bir paket: <del class="fiyat-eski"><span class="sr">Normal fiyatı </span>89,00 TL</del> <strong>75,65 TL</strong> · %15 abonelik indirimi · kargo ücretsiz · çeşidini sen seç, istediğin zaman durdur.</p>
+        </div>
+        <a class="dugme" href="abonelik.html">Aboneliği kur</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 04 İÇİNDEKİLER -->
+  <section class="bolum" id="icindekiler" aria-labelledby="icerik-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">04 — İçindekiler</p>
+        <h2 id="icerik-baslik">Kısa bir liste, <em>özenle seçilmiş.</em></h2>
+        <p class="ozet">İçinde ne olduğunu açık açık yazıyoruz. Hiçbir şeyi küçük puntoya saklamıyoruz.</p>
+      </div>
+
+      <div class="icerik-izgara">
+        <div class="icerik-sutun">
+          <p class="etiket">Bitkiler</p>
+          <h3>Tarifteki altı bitki</h3>
+          <p>Regl dönemindeki olası faydaları üzerine araştırmalar yapılmış, özenle seçilmiş bitkiler. Kısa notlar, çalışmaların bulgularını özetliyor.</p>
+          <ul class="icerik-liste">
+            <li><div><b>Melisa</b><small class="bitki-not">Araştırmalar melisanın bazı PMS belirtilerini azaltmaya yardımcı olabileceğini gösteriyor (2018).</small></div><span>Limon &amp; Tarçın</span></li>
+            <li><div><b>Tarçın</b><small class="bitki-not">Araştırmalar tarçının regl ağrısı ve eşlik eden belirtilerde iyileşmeye yardımcı olabileceğini gösteriyor (2020).</small></div><span>Limon &amp; Tarçın</span></li>
+            <li><div><b>Zencefil</b><small class="bitki-not">Araştırmalar zencefilin regl ağrısının şiddetini ve süresini azaltmaya yardımcı olabileceğini gösteriyor (2024).</small></div><span>Limon &amp; Tarçın</span></li>
+            <li><div><b>Isırgan otu</b></div><span>Bitter Çikolata</span></li>
+            <li><div><b>Aslan pençesi</b><small class="bitki-not">Geleneksel olarak kadın sağlığıyla anılır; insanlarda klinik kanıt sınırlıdır.</small></div><span>Bitter Çikolata</span></li>
+            <li><div><b>Rezene</b><small class="bitki-not">Araştırmalar rezenenin regl ağrısını azaltmaya yardımcı olabileceğini gösteriyor (2021).</small></div><span>Orman Meyveli</span></li>
+          </ul>
+          <p class="kaynak-bag">Çalışmaların künyeleri: <a href="hakkimizda.html#kaynakca">Kaynakça</a></p>
+        </div>
+        <div class="icerik-sutun">
+          <p class="etiket">Meyve ve kakao</p>
+          <h3>Lezzeti taşıyanlar</h3>
+          <p>Her çeşidin karakterini veren tanıdık tatlar.</p>
+          <ul class="icerik-liste">
+            <li><b>Limon</b><span>Limon &amp; Tarçın</span></li>
+            <li><b>Bitter çikolata</b><span>Bitter Çikolata</span></li>
+            <li><b>Çilek</b><span>Orman Meyveli</span></li>
+            <li><b>Ahududu</b><span>Orman Meyveli</span></li>
+            <li><b>Böğürtlen</b><span>Orman Meyveli</span></li>
+          </ul>
+          <p class="kaynak-bag">Alerjenler: buğday (gluten), süt ve yumurta içerir; Bitter Çikolata ayrıca soya içerir. Fındık ve diğer sert kabuklu meyve izi içerebilir.</p>
+        </div>
+        <div class="icerik-sutun magnezyum">
+          <p class="etiket">Magnezyum</p>
+          <p class="mg">112 mg</p>
+          <p class="kucuk">paket (96 g) başına magnezyum · BRD’nin %30’u</p>
+          <p>Üç çeşidin üçü de magnezyumla zenginleştirildi.</p>
+          <p>Magnezyum, yorgunluk ve bitkinliğin azalmasına ve normal kas fonksiyonuna katkıda bulunur.</p>
+          <p>Araştırmalar magnezyumun premenstrüel belirtiler üzerindeki etkisini inceledi (Walker ve ark., 1998).</p>
+          <p style="margin:0">100 g’da 117 mg magnezyum (BRD’nin %31’i). Besin değerleri tablosu ürün sayfalarında.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 NEDEN period. -->
+  <section class="bolum" id="neden" aria-labelledby="neden-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">05 — Neden period.</p>
+        <h2 id="neden-baslik">97 kadına <em>sorduk.</em></h2>
+        <p class="ozet">Regl dönemi hayatın olağan bir parçası. Biz de ona saklanacak bir şey olarak değil, kendine ayırdığın küçük bir mola olarak bakıyoruz.</p>
+      </div>
+
+      <div class="neden-izgara">
+        <div class="istatistik">
+          <div class="rakam">%85,6</div>
+          <p class="aciklama">böyle bir ürünü denemek istiyor.</p>
+          <p class="kirilim">%25,8 “kesinlikle denerim” · %59,8 “muhtemelen denerim”</p>
+          <div class="cubuk" aria-hidden="true"><span style="width:85.6%"></span></div>
+        </div>
+        <div class="istatistik">
+          <div class="rakam">%79,4</div>
+          <p class="aciklama">regl belirtilerinin günlük hayatını orta düzeyde ya da daha çok etkilediğini söylüyor.</p>
+          <p class="kirilim">%43,3 orta · %28,9 çok · %7,2 ciddi ölçüde</p>
+          <div class="cubuk" aria-hidden="true"><span style="width:79.4%"></span></div>
+        </div>
+        <div class="istatistik">
+          <div class="rakam">97</div>
+          <p class="aciklama">kadın katılımcıyla yapılan anket.</p>
+          <p class="kirilim">Fiyat beklentisi ve satın alma yeri tercihleri de soruldu.</p>
+          <div class="cubuk" aria-hidden="true"><span style="width:100%"></span></div>
+        </div>
+      </div>
+      <p class="kaynak">Kaynak: period. ekibinin “Regl Dönemini İyileştirmeye Yönelik Kurabiye Anketi”, 97 kadın katılımcı. Yüzdeler katılımcı yanıtlarıdır; ürünün bir etkisine ilişkin bulgu değildir.</p>
+
+      <div class="neden-metin">
+        <p class="manifesto">Regl’i fısıldamıyoruz. <em>Kurabiyeyi de saklamıyoruz.</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 SSS ÖZETİ -->
+  <section class="bolum" id="sss" aria-labelledby="sss-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">06 — Sık sorulanlar</p>
+        <h2 id="sss-baslik">Merak ettiklerin.</h2>
+      </div>
+      <div class="sss-izgara">
+        <div class="sss-liste">
+          <details>
+            <summary>period. bir ilaç ya da takviye mi?</summary>
+            <div class="cevap"><p>Hayır. period., regl konforu için magnezyumla zenginleştirilmiş, bitkili fonksiyonel bir sandviç kurabiyedir. period. bir gıdadır, ilaç değildir; şiddetli ağrıda hekimine danış.</p></div>
+          </details>
+          <details>
+            <summary>Abonelik nasıl işliyor?</summary>
+            <div class="cevap"><p>Döngü uzunluğunu ve son başlangıç tarihini girersin; her döngüde bir paket, tahmini başlangıcından 2–3 gün önce kapında olacak şekilde planlanır. Abonelikte paket %15 indirimle 75,65 TL ve kargo ücretsiz. Çeşidini teslimden 3 gün öncesine kadar değiştirebilir, aboneliğini istediğin zaman durdurabilir ya da iptal edebilirsin.</p></div>
+          </details>
+          <details>
+            <summary>Deneme kutusunda ne var?</summary>
+            <div class="cevap"><p>Üç çeşidin birer paketi: Limon &amp; Tarçın, Bitter Çikolata ve Orman Meyveli. Ayrı ayrı 267,00 TL; kutuda 239,00 TL, yani 28,00 TL tasarruf.</p></div>
+          </details>
+          <details>
+            <summary>Bir pakette kaç kurabiye var?</summary>
+            <div class="cevap"><p>Her pakette 8 sandviç kurabiye var; her biri yaklaşık 12 g, paket 96 g.</p></div>
+          </details>
+          <details>
+            <summary>Kargo ne kadar, ne zaman gelir?</summary>
+            <div class="cevap"><p>Siparişin 1 iş günü içinde kargoya verilir ve anlaşmalı kargo firmasıyla 1–3 iş günü içinde teslim edilir. Kargo 39,90 TL; 250 TL ve üzeri siparişlerde ücretsiz.</p></div>
+          </details>
+        </div>
+        <div class="bolum-son">
+          <a class="ok-bag" href="sss.html">Bütün sorular</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÜLTEN -->
+  <section class="bolum bulten" id="bulten" aria-labelledby="bulten-baslik">
+    <div class="kap bulten-ic">
+      <div class="bulten-metin">
+        <img class="bulten-cicek" src="assets/cicek-tek.png" width="956" height="782" alt="" loading="lazy">
+        <p class="etiket">Bülten</p>
+        <h2 id="bulten-baslik">Döngü <em>notları.</em></h2>
+        <p>Yeni çeşitlerden, kampanyalardan ve period. haberlerinden ilk sen haberdar ol. Kısa ve sakin. Kaydolana ilk siparişte %10 indirim.</p>
+      </div>
+      <div class="bulten-form">
+        <form data-form data-tamam="#bulten-tesekkur">
+          <label class="sr" for="bulten-eposta">E-posta adresin</label>
+          <div class="bulten-satir">
+            <input type="email" id="bulten-eposta" name="eposta" placeholder="e-posta adresin" autocomplete="email" required aria-describedby="bulten-eposta-hata bulten-not">
+            <button class="dugme" type="submit">Kaydol</button>
+          </div>
+          <p class="alan-hata" id="bulten-eposta-hata" role="alert"></p>
+          <p class="kucuk" id="bulten-not" style="margin:4px 0 0">Kaydolarak period. bülteninden e-posta almayı kabul edersin; istediğin zaman ayrılabilirsin. Ayrıntı: <a href="yasal/kvkk.html">KVKK Aydınlatma Metni</a>.</p>
+        </form>
+        <p class="tesekkur" id="bulten-tesekkur" tabindex="-1" hidden>Hoş geldin! İlk siparişine özel kodun: <strong class="kod">ILKMOLA10</strong><small>Kodu ödeme adımında gir; tek paket ve deneme kutusu kalemlerine %10 indirim uygulanır (abonelik zaten %15 indirimli, kod ona uygulanmaz).</small></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ALT BİLGİ BAŞLA -->
+<footer class="alt">
+  <div class="kap">
+    <div class="alt-izgara">
+      <div>
+        <a class="logo" href="index.html">period.</a>
+        <p class="alt-slogan" lang="en">It’s that time, Have a cookie.</p>
+        <p class="alt-tanim">Regl konforu için magnezyumla zenginleştirilmiş, bitkili fonksiyonel kurabiye.</p>
+      </div>
+      <nav aria-labelledby="alt-alisveris">
+        <h2 id="alt-alisveris">Alışveriş</h2>
+        <ul>
+          <li><a href="index.html#cesitler">Çeşitler</a></li>
+          <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+          <li><a href="abonelik.html">Abonelik</a></li>
+          <li><a href="sepet.html">Sepet</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-kurumsal">
+        <h2 id="alt-kurumsal">Kurumsal</h2>
+        <ul>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="sss.html">Sık sorulanlar</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-yasal">
+        <h2 id="alt-yasal">Yasal</h2>
+        <ul>
+          <li><a href="yasal/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="yasal/mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a></li>
+          <li><a href="yasal/on-bilgilendirme.html">Ön Bilgilendirme Formu</a></li>
+          <li><a href="yasal/iade-cayma.html">İade ve Cayma</a></li>
+          <li><a href="yasal/cerez.html">Çerez Politikası</a></li>
+        </ul>
+      </nav>
+      <div class="alt-iletisim">
+        <h2 id="alt-iletisim">İletişim</h2>
+        <address>
+          <ul>
+            <li><a href="mailto:merhaba@periodkurabiye.com.tr">merhaba@<wbr>periodkurabiye.com.tr</a></li>
+            <li><a href="tel:+908500000000">0850 000 00 00</a></li>
+            <li>Instagram: @periodkurabiye</li>
+            <li>Kadıköy, İstanbul</li>
+            <li class="alt-saat">Hafta içi 09.00–18.00</li>
+          </ul>
+        </address>
+      </div>
+    </div>
+    <ul class="alt-guven" aria-label="Alışveriş güvencesi">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg>Güvenli ödeme · 256-bit SSL</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 9.5h4l3 3.5v3.5h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>1 iş günü içinde kargoda</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg>250 TL ve üzeri ücretsiz kargo</li>
+    </ul>
+    <div class="alt-son">
+      <span>© 2026 period. Gıda Ticaret Ltd. Şti. Tüm hakları saklıdır.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEPET ÇEKMECESİ -->
+<div class="perde" id="sepet-perde" hidden></div>
+<aside class="cekmece" id="sepet-cekmece" role="dialog" aria-modal="true" aria-labelledby="sepet-baslik" hidden>
+  <div class="cekmece-bas">
+    <h2 id="sepet-baslik">Sepetin</h2>
+    <button class="kapat" type="button" data-sepet-kapat aria-label="Sepeti kapat">×</button>
+  </div>
+  <div class="cekmece-govde" data-sepet-liste></div>
+  <div class="cekmece-alt">
+    <div class="ara-toplam"><span>Ara toplam</span><strong data-sepet-ara-toplam>0,00 TL</strong></div>
+    <p class="kucuk">İndirim kodunu sepette ya da ödeme adımında girebilirsin.</p>
+    <div class="dugmeler">
+      <a class="dugme tam" href="odeme.html">Ödemeye geç</a>
+      <a class="dugme ikincil tam" href="sepet.html">Sepeti görüntüle</a>
+    </div>
+  </div>
+</aside>
+
+<div class="sr" aria-live="polite" id="duyuru"></div>
+<!-- ALT BİLGİ BİTİR -->
+
+<script src="js/period.js"></script>
+</body>
+</html>

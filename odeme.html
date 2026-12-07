@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ödeme — period.</title>
+<meta name="description" content="Teslimat ve ödeme bilgilerini gir, period. siparişini tamamla.">
+<link rel="stylesheet" href="css/period.css">
+<link rel="stylesheet" href="css/sayfa-alisveris.css">
+</head>
+<body>
+<!-- BAŞLIK BAŞLA -->
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div class="duyuru-cubugu">
+  250 TL ve üzeri ücretsiz kargo · Döngüne göre abonelik
+</div>
+<header class="baslik">
+  <div class="kap baslik-ic">
+    <a class="logo" href="index.html" aria-label="period. — ana sayfa">period.</a>
+    <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html#cesitler">Çeşitler</a></li>
+        <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+        <li><a href="abonelik.html">Abonelik</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sss.html">SSS</a></li>
+      </ul>
+    </nav>
+    <div class="baslik-sag">
+      <button class="menu-dugme" id="menu-dugme" type="button" data-menu-ac aria-expanded="false" aria-controls="ana-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <span class="menu-yazi">Menü</span><span class="sr"> menüyü aç ya da kapat</span>
+      </button>
+      <button class="sepet-dugme" id="sepet-dugme" type="button" data-sepet-ac aria-expanded="false" aria-controls="sepet-cekmece" aria-label="Sepet, 0 ürün">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="sepet-yazi">Sepet</span>
+        <span class="rozet" data-sepet-rozet aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- BAŞLIK BİTİR -->
+
+<main id="icerik">
+
+  <section class="sayfa-bas" aria-labelledby="sayfa-baslik">
+    <div class="kap">
+      <nav class="kirinti" aria-label="Konum">
+        <ol>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="sepet.html">Sepet</a></li>
+          <li><span aria-current="page">Ödeme</span></li>
+        </ol>
+      </nav>
+      <p class="etiket">Ödeme</p>
+      <h1 id="sayfa-baslik">Siparişini <em>tamamla.</em></h1>
+      <p class="ozet">İki kısa adım: teslimat bilgilerin, sonra ödeme. Paketin 1 iş günü içinde kargoda.</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="odeme" aria-label="Ödeme adımları">
+    <div class="kap">
+      <ol class="adimlar" aria-label="Adımlar">
+        <li class="adim" id="adim-1" aria-current="step"><span class="adim-no" aria-hidden="true">1</span><span>Teslimat</span></li>
+        <li class="adim" id="adim-2"><span class="adim-no" aria-hidden="true">2</span><span>Ödeme</span></li>
+        <li class="adim" id="adim-3"><span class="adim-no" aria-hidden="true">3</span><span>Onay</span></li>
+      </ol>
+
+      <div class="alisveris-izgara">
+        <div>
+          <!-- ADIM 1: TESLİMAT -->
+          <section class="adim-panel" id="panel-teslimat" aria-labelledby="teslimat-baslik">
+            <h2 id="teslimat-baslik" tabindex="-1">Teslimat <em>bilgilerin</em></h2>
+            <p class="ozet">Paketin nereye gelsin? Bütün alanlar gerekli.</p>
+
+            <form id="teslimat-form" novalidate>
+              <p class="form-genel-hata" id="teslimat-genel-hata" role="alert"></p>
+              <div class="form-izgara">
+                <div class="alan tam-satir">
+                  <label for="ad-soyad">Ad soyad</label>
+                  <input id="ad-soyad" name="ad-soyad" required autocomplete="name" maxlength="80" aria-describedby="ad-soyad-hata">
+                  <p class="alan-hata" id="ad-soyad-hata"></p>
+                </div>
+                <div class="alan">
+                  <label for="telefon">Telefon</label>
+                  <input id="telefon" name="telefon" type="tel" required autocomplete="tel" inputmode="tel" maxlength="20" aria-describedby="telefon-yardim telefon-hata">
+                  <p class="yardim" id="telefon-yardim">Ör. 0532 123 45 67</p>
+                  <p class="alan-hata" id="telefon-hata"></p>
+                </div>
+                <div class="alan">
+                  <label for="eposta">E-posta</label>
+                  <input id="eposta" name="eposta" type="email" required autocomplete="email" maxlength="120" aria-describedby="eposta-yardim eposta-hata">
+                  <p class="yardim" id="eposta-yardim">Sipariş bilgilerin bu adrese gelir.</p>
+                  <p class="alan-hata" id="eposta-hata"></p>
+                </div>
+                <div class="alan">
+                  <label for="il">İl</label>
+                  <input id="il" name="il" required autocomplete="address-level1" maxlength="40" aria-describedby="il-hata">
+                  <p class="alan-hata" id="il-hata"></p>
+                </div>
+                <div class="alan">
+                  <label for="ilce">İlçe</label>
+                  <input id="ilce" name="ilce" required autocomplete="address-level2" maxlength="40" aria-describedby="ilce-hata">
+                  <p class="alan-hata" id="ilce-hata"></p>
+                </div>
+                <div class="alan tam-satir">
+                  <label for="adres">Adres</label>
+                  <textarea id="adres" name="adres" required autocomplete="street-address" minlength="10" maxlength="300" aria-describedby="adres-yardim adres-hata"></textarea>
+                  <p class="yardim" id="adres-yardim">Mahalle, cadde / sokak, bina ve daire no.</p>
+                  <p class="alan-hata" id="adres-hata"></p>
+                </div>
+              </div>
+
+              <div class="onaylar">
+                <label class="onay"><input type="checkbox" id="onay-kvkk" name="onay-kvkk" required aria-describedby="onay-kvkk-hata"> <span><a href="yasal/kvkk.html" target="_blank" rel="noopener">KVKK Aydınlatma Metni<span class="sr"> (yeni sekmede açılır)</span></a>’ni okudum; kişisel verilerimin siparişimin teslimi için işlenmesini anladım.</span></label>
+                <p class="alan-hata" id="onay-kvkk-hata"></p>
+              </div>
+
+              <div class="dugmeler">
+                <button class="dugme" type="submit">Ödeme adımına geç</button>
+              </div>
+            </form>
+          </section>
+
+          <!-- ADIM 2: ÖDEME -->
+          <section class="adim-panel" id="panel-odeme" aria-labelledby="odeme-adim-baslik" hidden>
+            <h2 id="odeme-adim-baslik" tabindex="-1">Ödeme</h2>
+            <p class="ozet">Kart bilgilerini yaz, sözleşmeleri onayla ve siparişini tamamla.</p>
+
+            <div class="teslimat-ozet">
+              <div class="teslimat-ozet-bas">
+                <p class="etiket">Teslimat</p>
+                <button class="metin-dugme" type="button" data-teslimata-don>Düzenle<span class="sr">: teslimat bilgileri</span></button>
+              </div>
+              <dl>
+                <div><dt>Ad soyad</dt><dd data-ozet-alan="ad-soyad"></dd></div>
+                <div><dt>Telefon</dt><dd data-ozet-alan="telefon"></dd></div>
+                <div><dt>E-posta</dt><dd data-ozet-alan="eposta"></dd></div>
+                <div><dt>Adres</dt><dd data-ozet-alan="adres-tam"></dd></div>
+              </dl>
+            </div>
+
+            <form id="odeme-form" autocomplete="off" novalidate>
+              <p class="form-genel-hata" id="odeme-genel-hata" role="alert"></p>
+              <fieldset class="kart-kutu">
+                <legend><svg class="kilit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Kart bilgileri</legend>
+                <div class="form-izgara kart-izgara">
+                  <div class="alan tam-satir">
+                    <label for="kart-ad">Kart üzerindeki ad</label>
+                    <input id="kart-ad" required autocomplete="off" maxlength="60" spellcheck="false" aria-describedby="kart-ad-hata">
+                    <p class="alan-hata" id="kart-ad-hata"></p>
+                  </div>
+                  <div class="alan tam-satir">
+                    <label for="kart-no">Kart numarası</label>
+                    <input id="kart-no" required autocomplete="off" inputmode="numeric" maxlength="23" spellcheck="false" placeholder="0000 0000 0000 0000" aria-describedby="kart-no-hata">
+                    <p class="alan-hata" id="kart-no-hata"></p>
+                  </div>
+                  <div class="alan">
+                    <label for="kart-skt">Son kullanma (AA/YY)</label>
+                    <input id="kart-skt" required autocomplete="off" inputmode="numeric" maxlength="5" placeholder="AA/YY" aria-describedby="kart-skt-hata">
+                    <p class="alan-hata" id="kart-skt-hata"></p>
+                  </div>
+                  <div class="alan">
+                    <label for="kart-cvv">CVV</label>
+                    <input id="kart-cvv" required autocomplete="off" inputmode="numeric" maxlength="4" aria-describedby="kart-cvv-yardim kart-cvv-hata">
+                    <p class="yardim" id="kart-cvv-yardim">Kartın arkasındaki 3 haneli kod.</p>
+                    <p class="alan-hata" id="kart-cvv-hata"></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="onaylar">
+                <label class="onay"><input type="checkbox" id="onay-on-bilgi" required aria-describedby="onay-on-bilgi-hata"> <span><a href="yasal/on-bilgilendirme.html" target="_blank" rel="noopener">Ön Bilgilendirme Formu<span class="sr"> (yeni sekmede açılır)</span></a>’nu okudum.</span></label>
+                <p class="alan-hata" id="onay-on-bilgi-hata"></p>
+                <label class="onay"><input type="checkbox" id="onay-mesafeli" required aria-describedby="onay-mesafeli-hata"> <span><a href="yasal/mesafeli-satis.html" target="_blank" rel="noopener">Mesafeli Satış Sözleşmesi<span class="sr"> (yeni sekmede açılır)</span></a>’ni okudum ve onaylıyorum. <a href="yasal/iade-cayma.html" target="_blank" rel="noopener">İade ve cayma<span class="sr"> (yeni sekmede açılır)</span></a> koşullarını biliyorum.</span></label>
+                <p class="alan-hata" id="onay-mesafeli-hata"></p>
+              </div>
+
+              <div class="dugmeler">
+                <button class="dugme" type="submit" id="tamamla-dugme">Siparişi tamamla<span data-t-genel-dugme></span></button>
+                <button class="dugme ikincil" type="button" data-teslimata-don>Teslimata dön</button>
+              </div>
+            </form>
+          </section>
+        </div>
+
+        <!-- SİPARİŞ ÖZETİ (sepetten) -->
+        <aside class="ozet-kutu" id="odeme-ozet-kutu" aria-labelledby="ozet-baslik">
+          <p class="etiket">Özet</p>
+          <h2 id="ozet-baslik">Sipariş özeti</h2>
+          <ul class="kalem-liste" id="odeme-kalemler"></ul>
+          <p class="ozet-bos" id="odeme-bos" hidden>Sepetin boş. <a href="index.html#cesitler">Çeşitlere göz at</a></p>
+          <dl class="ozet-satirlar">
+            <div><dt>Ara toplam</dt><dd data-t-ara>0,00 TL</dd></div>
+            <div data-t-indirim-satir hidden><dt>İndirim <span data-t-kupon></span></dt><dd data-t-indirim></dd></div>
+            <div><dt>Kargo</dt><dd data-t-kargo>Ücretsiz</dd></div>
+            <div class="toplam"><dt>Toplam</dt><dd data-t-genel>0,00 TL</dd></div>
+          </dl>
+          <div class="kargo-kutu" id="odeme-kargo-cubuk"></div>
+          <div class="kupon">
+            <form data-kupon-form novalidate>
+              <label for="kupon-kod">İndirim kodu</label>
+              <div class="kupon-satir">
+                <input id="kupon-kod" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" aria-describedby="kupon-not kupon-ileti">
+                <button class="dugme kucuk ikincil" type="submit">Uygula</button>
+              </div>
+            </form>
+            <p class="kupon-aktif" data-kupon-aktif hidden><span><b data-kupon-kod></b> uygulandı</span> <button class="metin-dugme" type="button" data-kupon-kaldir>Kaldır<span class="sr">: indirim kodu</span></button></p>
+            <p class="kupon-ileti" id="kupon-ileti" data-kupon-ileti role="status"></p>
+            <p class="kucuk kupon-not" id="kupon-not">Kod tek paket ve deneme kutusu kalemlerine %10 indirim uygular. Abonelik zaten %15 indirimli olduğu için kod abonelik kalemine uygulanmaz.</p>
+          </div>
+          <div class="dugmeler"><a class="dugme ikincil tam" href="sepet.html">Sepeti düzenle</a></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ALT BİLGİ BAŞLA -->
+<footer class="alt">
+  <div class="kap">
+    <div class="alt-izgara">
+      <div>
+        <a class="logo" href="index.html">period.</a>
+        <p class="alt-slogan" lang="en">It’s that time, Have a cookie.</p>
+        <p class="alt-tanim">Regl konforu için magnezyumla zenginleştirilmiş, bitkili fonksiyonel kurabiye.</p>
+      </div>
+      <nav aria-labelledby="alt-alisveris">
+        <h2 id="alt-alisveris">Alışveriş</h2>
+        <ul>
+          <li><a href="index.html#cesitler">Çeşitler</a></li>
+          <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+          <li><a href="abonelik.html">Abonelik</a></li>
+          <li><a href="sepet.html">Sepet</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-kurumsal">
+        <h2 id="alt-kurumsal">Kurumsal</h2>
+        <ul>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="sss.html">Sık sorulanlar</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-yasal">
+        <h2 id="alt-yasal">Yasal</h2>
+        <ul>
+          <li><a href="yasal/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="yasal/mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a></li>
+          <li><a href="yasal/on-bilgilendirme.html">Ön Bilgilendirme Formu</a></li>
+          <li><a href="yasal/iade-cayma.html">İade ve Cayma</a></li>
+          <li><a href="yasal/cerez.html">Çerez Politikası</a></li>
+        </ul>
+      </nav>
+      <div class="alt-iletisim">
+        <h2 id="alt-iletisim">İletişim</h2>
+        <address>
+          <ul>
+            <li><a href="mailto:merhaba@periodkurabiye.com.tr">merhaba@<wbr>periodkurabiye.com.tr</a></li>
+            <li><a href="tel:+908500000000">0850 000 00 00</a></li>
+            <li>Instagram: @periodkurabiye</li>
+            <li>Kadıköy, İstanbul</li>
+            <li class="alt-saat">Hafta içi 09.00–18.00</li>
+          </ul>
+        </address>
+      </div>
+    </div>
+    <ul class="alt-guven" aria-label="Alışveriş güvencesi">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg>Güvenli ödeme · 256-bit SSL</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 9.5h4l3 3.5v3.5h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>1 iş günü içinde kargoda</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg>250 TL ve üzeri ücretsiz kargo</li>
+    </ul>
+    <div class="alt-son">
+      <span>© 2026 period. Gıda Ticaret Ltd. Şti. Tüm hakları saklıdır.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEPET ÇEKMECESİ -->
+<div class="perde" id="sepet-perde" hidden></div>
+<aside class="cekmece" id="sepet-cekmece" role="dialog" aria-modal="true" aria-labelledby="sepet-baslik" hidden>
+  <div class="cekmece-bas">
+    <h2 id="sepet-baslik">Sepetin</h2>
+    <button class="kapat" type="button" data-sepet-kapat aria-label="Sepeti kapat">×</button>
+  </div>
+  <div class="cekmece-govde" data-sepet-liste></div>
+  <div class="cekmece-alt">
+    <div class="ara-toplam"><span>Ara toplam</span><strong data-sepet-ara-toplam>0,00 TL</strong></div>
+    <p class="kucuk">İndirim kodunu sepette ya da ödeme adımında girebilirsin.</p>
+    <div class="dugmeler">
+      <a class="dugme tam" href="odeme.html">Ödemeye geç</a>
+      <a class="dugme ikincil tam" href="sepet.html">Sepeti görüntüle</a>
+    </div>
+  </div>
+</aside>
+
+<div class="sr" aria-live="polite" id="duyuru"></div>
+<!-- ALT BİLGİ BİTİR -->
+
+<script src="js/period.js"></script>
+<script src="js/sayfa-alisveris.js"></script>
+<script>
+/* odeme.html — sayfaya özgü: adım geçişi, teslimat ve kart doğrulaması, sepetten özet, sipariş.
+   Kart verisi hiçbir yere gönderilmez ve hiçbir depoya yazılmaz: yalnız doğrulanır, sipariş oluşunca alanlar boşaltılır.
+   PERIOD.siparis.olustur'a yalnız teslimat adı ve ili verilir. */
+(function () {
+  'use strict';
+  var P = window.PERIOD, A = window.PERIOD_ALISVERIS;
+  var teslimatForm = document.getElementById('teslimat-form');
+  var odemeForm = document.getElementById('odeme-form');
+  var panel1 = document.getElementById('panel-teslimat');
+  var panel2 = document.getElementById('panel-odeme');
+  var teslimat = null;   /* yalnız bu sayfanın belleğinde */
+
+  /* ---------- Adım göstergesi ---------- */
+  function adimGoster(n) {
+    [1, 2, 3].forEach(function (i) {
+      var li = document.getElementById('adim-' + i);
+      if (i === n) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+      li.classList.toggle('tamam', i < n);
+      var sr = li.querySelector('.sr');
+      if (i < n && !sr) { sr = document.createElement('span'); sr.className = 'sr'; sr.textContent = ' (tamamlandı)'; li.appendChild(sr); }
+      if (i >= n && sr) li.removeChild(sr);
+    });
+    panel1.hidden = n !== 1;
+    panel2.hidden = n !== 2;
+    var h = document.getElementById(n === 1 ? 'teslimat-baslik' : 'odeme-adim-baslik');
+    if (h) h.focus();
+  }
+  function bosSepetHatasi(yer) {
+    if (P.sepet.toplamAdet()) return false;
+    yer.textContent = 'Sepetin boş; devam etmek için önce ürün ekle.';
+    yer.setAttribute('tabindex', '-1'); yer.focus();
+    return true;
+  }
+
+  /* ---------- 1. adım: teslimat ---------- */
+  P.form.bagla(teslimatForm, {
+    dogrula: function (f) {
+      var h = [];
+      var ad = f.elements['ad-soyad'];
+      if (ad.value.trim() && ad.value.trim().split(/\s+/).length < 2) h.push({ alan: ad, mesaj: 'Adını ve soyadını birlikte yaz.' });
+      var tel = f.elements['telefon'];
+      if (tel.value.trim() && !/^(90|0)?\d{10}$/.test(tel.value.replace(/\D/g, ''))) h.push({ alan: tel, mesaj: 'Telefon numarasını 05xx xxx xx xx biçiminde yaz.' });
+      var adres = f.elements['adres'];
+      if (adres.value.trim() && adres.value.trim().length < 10) h.push({ alan: adres, mesaj: 'Adresi biraz daha ayrıntılı yaz (en az 10 karakter).' });
+      return h;
+    },
+    tamam: function (veri) {
+      var genel = document.getElementById('teslimat-genel-hata');
+      genel.textContent = '';
+      if (bosSepetHatasi(genel)) return;
+      teslimat = veri;
+      var goster = {
+        'ad-soyad': veri['ad-soyad'].trim(),
+        'telefon': veri['telefon'].trim(),
+        'eposta': veri['eposta'].trim(),
+        'adres-tam': veri['adres'].trim() + ', ' + veri['ilce'].trim() + ' / ' + veri['il'].trim()
+      };
+      Array.prototype.forEach.call(document.querySelectorAll('[data-ozet-alan]'), function (dd) {
+        dd.textContent = goster[dd.getAttribute('data-ozet-alan')] || '';
+      });
+      adimGoster(2);
+      P.arayuz.duyur('Teslimat bilgileri kaydedildi. Ödeme adımındasın.');
+    }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-teslimata-don]'), function (b) {
+    b.addEventListener('click', function () { adimGoster(1); });
+  });
+
+  /* ---------- 2. adım: kart biçimlendirme ve doğrulama ---------- */
+  var kartNo = document.getElementById('kart-no');
+  var kartSkt = document.getElementById('kart-skt');
+  var kartCvv = document.getElementById('kart-cvv');
+  var kartAd = document.getElementById('kart-ad');
+  function rakam(v) { return String(v || '').replace(/\D/g, ''); }
+  /* Biçimi yeniden yazar, imleci aynı sayıda rakamın ardında tutar */
+  function bicimle(g, fn) {
+    var once = rakam(g.value.slice(0, g.selectionStart == null ? g.value.length : g.selectionStart)).length;
+    var yeni = fn(g.value);
+    if (yeni === g.value) return;
+    g.value = yeni;
+    var i = 0, say = 0;
+    while (i < yeni.length && say < once) { if (/\d/.test(yeni.charAt(i))) say++; i++; }
+    try { g.setSelectionRange(i, i); } catch (e) { /* */ }
+  }
+  kartNo.addEventListener('input', function () {
+    bicimle(kartNo, function (v) { return rakam(v).slice(0, 19).replace(/(\d{4})(?=\d)/g, '$1 '); });
+  });
+  kartSkt.addEventListener('input', function (e) {
+    var sil = e.inputType && e.inputType.indexOf('delete') === 0;
+    bicimle(kartSkt, function (v) {
+      var r = rakam(v).slice(0, 4);
+      if (r.length > 2) return r.slice(0, 2) + '/' + r.slice(2);
+      if (r.length === 2 && !sil) return r + '/';
+      return r;
+    });
+  });
+  kartCvv.addEventListener('input', function () { bicimle(kartCvv, function (v) { return rakam(v).slice(0, 4); }); });
+
+  function luhn(r) {
+    var t = 0, cift = false;
+    for (var i = r.length - 1; i >= 0; i--) {
+      var d = +r.charAt(i);
+      if (cift) { d *= 2; if (d > 9) d -= 9; }
+      t += d; cift = !cift;
+    }
+    return t % 10 === 0;
+  }
+  function amex(r) { return /^3[47]/.test(r); }
+
+  P.form.bagla(odemeForm, {
+    dogrula: function () {
+      var h = [];
+      if (kartAd.value.trim() && !/^[A-Za-zÇĞİÖŞÜçğıöşü.'\- ]{3,}$/.test(kartAd.value.trim())) h.push({ alan: kartAd, mesaj: 'Kart üzerindeki adı harflerle yaz.' });
+      var no = rakam(kartNo.value);
+      if (kartNo.value.trim() && (no.length < 13 || no.length > 19 || !luhn(no))) h.push({ alan: kartNo, mesaj: 'Kart numarası geçerli değil.' });
+      var m = /^(\d{2})\/(\d{2})$/.exec(kartSkt.value.trim());
+      if (kartSkt.value.trim()) {
+        if (!m || +m[1] < 1 || +m[1] > 12) h.push({ alan: kartSkt, mesaj: 'Son kullanma tarihini AA/YY biçiminde yaz.' });
+        else {
+          var simdi = new Date(), ay = +m[1], yil = 2000 + +m[2];
+          var fark = (yil - simdi.getFullYear()) * 12 + (ay - (simdi.getMonth() + 1));
+          if (fark < 0) h.push({ alan: kartSkt, mesaj: 'Kartın son kullanma tarihi geçmiş.' });
+          else if (fark > 240) h.push({ alan: kartSkt, mesaj: 'Son kullanma tarihini kontrol et.' });
+        }
+      }
+      var cvv = rakam(kartCvv.value);
+      if (kartCvv.value.trim() && cvv.length !== (amex(no) ? 4 : 3)) h.push({ alan: kartCvv, mesaj: amex(no) ? 'CVV 4 haneli olmalı.' : 'CVV 3 haneli olmalı.' });
+      return h;
+    },
+    tamam: function () {
+      var genel = document.getElementById('odeme-genel-hata');
+      genel.textContent = '';
+      if (bosSepetHatasi(genel)) return;
+      if (!teslimat) { adimGoster(1); return; }
+      /* Siparişe yalnız ad ve il gider; kart alanları hemen boşaltılır */
+      var s = P.siparis.olustur({ ad: teslimat['ad-soyad'], il: teslimat['il'] });
+      odemeForm.reset();
+      teslimatForm.reset();
+      teslimat = null;
+      if (s) window.location.href = 'siparis-tamam.html';
+    }
+  });
+
+  /* ---------- Sipariş özeti (sepetten, salt okunur) ---------- */
+  var ozetKutu = document.getElementById('odeme-ozet-kutu');
+  function ozetCiz() {
+    var l = P.sepet.liste();
+    var ul = document.getElementById('odeme-kalemler');
+    A.kalemlerCiz(ul, l);
+    ul.hidden = !l.length;
+    document.getElementById('odeme-bos').hidden = !!l.length;
+    var t = A.sepetToplamlari();
+    A.toplamlarCiz(ozetKutu, t);
+    P.arayuz.kargoCubugu(document.getElementById('odeme-kargo-cubuk'));
+    var d = document.querySelector('[data-t-genel-dugme]');
+    if (d) d.textContent = l.length ? ' · ' + P.tl(t.genelToplam) : '';
+  }
+  function baslat() {
+    A.kuponBagla(ozetKutu);
+    ozetCiz();
+    document.addEventListener('period:sepet', ozetCiz);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', baslat); else baslat();
+})();
+</script>
+</body>
+</html>

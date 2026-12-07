@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sepet — period.</title>
+<meta name="description" content="period. sepetin: ürünler, adetler, indirim kodu ve kargo.">
+<link rel="stylesheet" href="css/period.css">
+<link rel="stylesheet" href="css/sayfa-alisveris.css">
+</head>
+<body>
+<!-- BAŞLIK BAŞLA -->
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div class="duyuru-cubugu">
+  250 TL ve üzeri ücretsiz kargo · Döngüne göre abonelik
+</div>
+<header class="baslik">
+  <div class="kap baslik-ic">
+    <a class="logo" href="index.html" aria-label="period. — ana sayfa">period.</a>
+    <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html#cesitler">Çeşitler</a></li>
+        <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+        <li><a href="abonelik.html">Abonelik</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sss.html">SSS</a></li>
+      </ul>
+    </nav>
+    <div class="baslik-sag">
+      <button class="menu-dugme" id="menu-dugme" type="button" data-menu-ac aria-expanded="false" aria-controls="ana-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <span class="menu-yazi">Menü</span><span class="sr"> menüyü aç ya da kapat</span>
+      </button>
+      <button class="sepet-dugme" id="sepet-dugme" type="button" data-sepet-ac aria-expanded="false" aria-controls="sepet-cekmece" aria-label="Sepet, 0 ürün">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="sepet-yazi">Sepet</span>
+        <span class="rozet" data-sepet-rozet aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- BAŞLIK BİTİR -->
+
+<main id="icerik">
+
+  <section class="sayfa-bas" aria-labelledby="sayfa-baslik">
+    <div class="kap">
+      <nav class="kirinti" aria-label="Konum">
+        <ol>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><span aria-current="page">Sepet</span></li>
+        </ol>
+      </nav>
+      <p class="etiket">Alışveriş</p>
+      <h1 id="sayfa-baslik">Sepetin, <em>bir bakışta.</em></h1>
+      <p class="ozet" id="sepet-ozet-metin">Adetleri buradan değiştirebilir, istemediğini kaldırabilirsin.</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="sepet" aria-labelledby="sepet-liste-baslik">
+    <div class="kap">
+      <div class="alisveris-izgara" id="sepet-dolu">
+        <div>
+          <h2 class="sr" id="sepet-liste-baslik">Sepetteki ürünler</h2>
+          <div class="kargo-kutu" id="sepet-kargo-cubuk"></div>
+          <div class="sepet-sayfa" id="sepet-sayfa-liste"></div>
+          <div class="sepet-alt-bag">
+            <a class="ok-bag" href="index.html#cesitler">Alışverişe devam et</a>
+            <a class="ok-bag" href="abonelik.html">Abonelik planla</a>
+          </div>
+        </div>
+
+        <aside class="ozet-kutu" id="sepet-ozet" aria-labelledby="ozet-baslik">
+          <p class="etiket">Özet</p>
+          <h2 id="ozet-baslik">Sipariş özeti</h2>
+          <dl class="ozet-satirlar">
+            <div><dt>Ara toplam</dt><dd data-t-ara>0,00 TL</dd></div>
+            <div data-t-indirim-satir hidden><dt>İndirim <span data-t-kupon></span></dt><dd data-t-indirim></dd></div>
+            <div><dt>Kargo</dt><dd data-t-kargo>Ücretsiz</dd></div>
+            <div class="toplam"><dt>Toplam</dt><dd data-t-genel>0,00 TL</dd></div>
+          </dl>
+          <div class="kupon">
+            <form data-kupon-form novalidate>
+              <label for="kupon-kod">İndirim kodu</label>
+              <div class="kupon-satir">
+                <input id="kupon-kod" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" aria-describedby="kupon-not kupon-ileti">
+                <button class="dugme kucuk ikincil" type="submit">Uygula</button>
+              </div>
+            </form>
+            <p class="kupon-aktif" data-kupon-aktif hidden><span><b data-kupon-kod></b> uygulandı</span> <button class="metin-dugme" type="button" data-kupon-kaldir>Kaldır<span class="sr">: indirim kodu</span></button></p>
+            <p class="kupon-ileti" id="kupon-ileti" data-kupon-ileti role="status"></p>
+            <p class="kucuk kupon-not" id="kupon-not">Kod tek paket ve deneme kutusu kalemlerine %10 indirim uygular. Abonelik zaten %15 indirimli olduğu için kod abonelik kalemine uygulanmaz.</p>
+          </div>
+          <div class="dugmeler">
+            <a class="dugme tam" href="odeme.html">Ödemeye geç</a>
+          </div>
+          <p class="kucuk">Kargo 39,90 TL; 250,00 TL ve üzeri siparişte ve abonelikte ücretsiz. 1 iş günü içinde kargoda.</p>
+        </aside>
+      </div>
+
+      <div class="sepet-bos" id="sepet-bos" hidden>
+        <img class="sepet-bos-cicek" src="assets/cicek-tek.png" width="956" height="782" alt="">
+        <h2 id="sepet-bos-baslik" tabindex="-1">Sepetin <em>şimdilik boş.</em></h2>
+        <p>Bir çeşit seç, üçünü birden dene ya da paketin döngüne göre gelsin.</p>
+        <div class="dugmeler">
+          <a class="dugme" href="index.html#cesitler">Çeşitlere göz at</a>
+          <a class="dugme ikincil" href="deneme-kutusu.html">Deneme kutusu</a>
+          <a class="dugme ikincil" href="abonelik.html">Abonelik</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ALT BİLGİ BAŞLA -->
+<footer class="alt">
+  <div class="kap">
+    <div class="alt-izgara">
+      <div>
+        <a class="logo" href="index.html">period.</a>
+        <p class="alt-slogan" lang="en">It’s that time, Have a cookie.</p>
+        <p class="alt-tanim">Regl konforu için magnezyumla zenginleştirilmiş, bitkili fonksiyonel kurabiye.</p>
+      </div>
+      <nav aria-labelledby="alt-alisveris">
+        <h2 id="alt-alisveris">Alışveriş</h2>
+        <ul>
+          <li><a href="index.html#cesitler">Çeşitler</a></li>
+          <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+          <li><a href="abonelik.html">Abonelik</a></li>
+          <li><a href="sepet.html">Sepet</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-kurumsal">
+        <h2 id="alt-kurumsal">Kurumsal</h2>
+        <ul>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="sss.html">Sık sorulanlar</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-yasal">
+        <h2 id="alt-yasal">Yasal</h2>
+        <ul>
+          <li><a href="yasal/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="yasal/mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a></li>
+          <li><a href="yasal/on-bilgilendirme.html">Ön Bilgilendirme Formu</a></li>
+          <li><a href="yasal/iade-cayma.html">İade ve Cayma</a></li>
+          <li><a href="yasal/cerez.html">Çerez Politikası</a></li>
+        </ul>
+      </nav>
+      <div class="alt-iletisim">
+        <h2 id="alt-iletisim">İletişim</h2>
+        <address>
+          <ul>
+            <li><a href="mailto:merhaba@periodkurabiye.com.tr">merhaba@<wbr>periodkurabiye.com.tr</a></li>
+            <li><a href="tel:+908500000000">0850 000 00 00</a></li>
+            <li>Instagram: @periodkurabiye</li>
+            <li>Kadıköy, İstanbul</li>
+            <li class="alt-saat">Hafta içi 09.00–18.00</li>
+          </ul>
+        </address>
+      </div>
+    </div>
+    <ul class="alt-guven" aria-label="Alışveriş güvencesi">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg>Güvenli ödeme · 256-bit SSL</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 9.5h4l3 3.5v3.5h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>1 iş günü içinde kargoda</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg>250 TL ve üzeri ücretsiz kargo</li>
+    </ul>
+    <div class="alt-son">
+      <span>© 2026 period. Gıda Ticaret Ltd. Şti. Tüm hakları saklıdır.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEPET ÇEKMECESİ -->
+<div class="perde" id="sepet-perde" hidden></div>
+<aside class="cekmece" id="sepet-cekmece" role="dialog" aria-modal="true" aria-labelledby="sepet-baslik" hidden>
+  <div class="cekmece-bas">
+    <h2 id="sepet-baslik">Sepetin</h2>
+    <button class="kapat" type="button" data-sepet-kapat aria-label="Sepeti kapat">×</button>
+  </div>
+  <div class="cekmece-govde" data-sepet-liste></div>
+  <div class="cekmece-alt">
+    <div class="ara-toplam"><span>Ara toplam</span><strong data-sepet-ara-toplam>0,00 TL</strong></div>
+    <p class="kucuk">İndirim kodunu sepette ya da ödeme adımında girebilirsin.</p>
+    <div class="dugmeler">
+      <a class="dugme tam" href="odeme.html">Ödemeye geç</a>
+      <a class="dugme ikincil tam" href="sepet.html">Sepeti görüntüle</a>
+    </div>
+  </div>
+</aside>
+
+<div class="sr" aria-live="polite" id="duyuru"></div>
+<!-- ALT BİLGİ BİTİR -->
+
+<script src="js/period.js"></script>
+<script src="js/sayfa-alisveris.js"></script>
+<script>
+/* sepet.html — sayfaya özgü çizim. Sepet, kargo ve kupon mantığı period.js'te; ortak çizim js/sayfa-alisveris.js'te. */
+(function () {
+  'use strict';
+  var P = window.PERIOD, A = window.PERIOD_ALISVERIS;
+  var kap = document.getElementById('sepet-sayfa-liste');
+  var dolu = document.getElementById('sepet-dolu');
+  var bos = document.getElementById('sepet-bos');
+  var bosBaslik = document.getElementById('sepet-bos-baslik');
+  var ozetMetin = document.getElementById('sepet-ozet-metin');
+  var ozet = document.getElementById('sepet-ozet');
+  P.arayuz.satirIslemBagla(kap);   /* −, +, Kaldır (bir kez) */
+
+  function ciz() {
+    var l = P.sepet.liste();
+    var odakIcerde = kap.contains(document.activeElement);
+    if (!l.length) {
+      kap.textContent = '';
+      dolu.hidden = true;
+      bos.hidden = false;
+      ozetMetin.textContent = 'Henüz bir şey eklemedin.';
+      if (odakIcerde) bosBaslik.focus();   /* son kalem kaldırıldıysa odak boş sepet başlığına */
+      return;
+    }
+    dolu.hidden = false;
+    bos.hidden = true;
+    P.arayuz.satirlarCiz(kap);
+    P.arayuz.kargoCubugu(document.getElementById('sepet-kargo-cubuk'));
+    A.toplamlarCiz(ozet, A.sepetToplamlari());
+    ozetMetin.textContent = 'Sepetinde ' + P.sepet.toplamAdet() + ' ürün var. Adetleri buradan değiştirebilir, istemediğini kaldırabilirsin.';
+  }
+  function baslat() {
+    A.kuponBagla(ozet);
+    ciz();
+    document.addEventListener('period:sepet', ciz);
+  }
+  /* period.js sepeti DOMContentLoaded'da yükler; çizim ondan sonra */
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', baslat); else baslat();
+})();
+</script>
+</body>
+</html>

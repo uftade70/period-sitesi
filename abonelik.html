@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abonelik — period.</title>
+<meta name="description" content="Döngüne göre abonelik: her döngüde bir paket period. kurabiye, %15 indirimli ve kargo ücretsiz.">
+<link rel="stylesheet" href="css/period.css">
+<link rel="stylesheet" href="css/sayfa-alisveris.css">
+</head>
+<body>
+<!-- BAŞLIK BAŞLA -->
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div class="duyuru-cubugu">
+  250 TL ve üzeri ücretsiz kargo · Döngüne göre abonelik
+</div>
+<header class="baslik">
+  <div class="kap baslik-ic">
+    <a class="logo" href="index.html" aria-label="period. — ana sayfa">period.</a>
+    <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html#cesitler">Çeşitler</a></li>
+        <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+        <li><a href="abonelik.html">Abonelik</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sss.html">SSS</a></li>
+      </ul>
+    </nav>
+    <div class="baslik-sag">
+      <button class="menu-dugme" id="menu-dugme" type="button" data-menu-ac aria-expanded="false" aria-controls="ana-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <span class="menu-yazi">Menü</span><span class="sr"> menüyü aç ya da kapat</span>
+      </button>
+      <button class="sepet-dugme" id="sepet-dugme" type="button" data-sepet-ac aria-expanded="false" aria-controls="sepet-cekmece" aria-label="Sepet, 0 ürün">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="sepet-yazi">Sepet</span>
+        <span class="rozet" data-sepet-rozet aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- BAŞLIK BİTİR -->
+
+<main id="icerik">
+
+  <section class="sayfa-bas" aria-labelledby="sayfa-baslik">
+    <div class="kap">
+      <nav class="kirinti" aria-label="Konum">
+        <ol>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><span aria-current="page">Abonelik</span></li>
+        </ol>
+      </nav>
+      <p class="etiket">Abonelik</p>
+      <h1 id="sayfa-baslik">Döngüne göre, <em>her ay kapında.</em></h1>
+      <p class="ozet">Döngünü bir kez gir, çeşidini seç. Paketin her döngüde, tahmini başlangıcından 2–3 gün önce kapında olsun; %15 indirimli, kargo ücretsiz.</p>
+    </div>
+  </section>
+
+  <!-- 01 DÖNGÜ PLANI -->
+  <section class="bolum zemin-kart" id="planla" aria-labelledby="plan-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">01 — Döngü planı</p>
+        <h2 id="plan-baslik">Önce <em>döngünü</em> tanıyalım.</h2>
+        <p class="ozet">Son regl başlangıç tarihini ve döngü uzunluğunu gir; bir sonraki tahmini başlangıcı ve paketin kapında olması önerilen günleri hemen görelim.</p>
+      </div>
+
+      <div class="plan-izgara">
+        <form data-planlayici data-p-halka="#halka-abone" data-p-sayi="#abone-sayi" data-p-yazi="#abone-yazi" data-p-halka-baslik="#halka-abone-ad" autocomplete="off" id="abone-plan">
+          <div class="alan">
+            <label for="son-baslangic">Son regl başlangıç tarihin</label>
+            <input type="date" id="son-baslangic" name="son-baslangic" data-p-tarih aria-describedby="plan-hata">
+          </div>
+          <div class="alan">
+            <label for="dongu-uzunluk">Döngü uzunluğu (gün)</label>
+            <input type="number" id="dongu-uzunluk" name="dongu-uzunluk" data-p-uzunluk value="28" min="21" max="45" step="1" inputmode="numeric" aria-describedby="uzunluk-yardim plan-hata">
+            <p class="yardim" id="uzunluk-yardim">Varsayılan 28 gün; kendi ortalamanı yazabilirsin (21–45).</p>
+          </div>
+          <p class="hata" id="plan-hata" data-p-hata role="alert"></p>
+          <button class="dugme" type="submit">Hesapla</button>
+
+          <dl class="sonuc" aria-live="polite">
+            <div><dt>Sonraki tahmini başlangıç</dt><dd class="vurgu" data-p-sonraki>—</dd></div>
+            <div><dt>Paketin kapında olması önerilen</dt><dd data-p-teslim>—</dd></div>
+            <div><dt>Bugün</dt><dd data-p-bugun>—</dd></div>
+          </dl>
+          <p class="sonuc-ek" data-p-ek aria-live="polite"></p>
+          <p class="tahmin-notu"><strong>Bu bir tahmindir.</strong> Döngüler aydan aya değişebilir. Girdiğin tarih yalnız bu hesap için kullanılır, saklanmaz.</p>
+        </form>
+
+        <figure class="plan-halka">
+          <div class="halka">
+            <svg id="halka-abone" viewBox="0 0 600 600" role="img" aria-labelledby="halka-abone-ad"><title id="halka-abone-ad">Senin döngün: tarih girildiğinde güncellenir.</title></svg>
+            <div class="halka-merkez sayac" aria-hidden="true">
+              <div><span class="merkez-sayi" id="abone-sayi">28</span><span class="merkez-yazi" id="abone-yazi">günlük döngü</span></div>
+            </div>
+          </div>
+          <figcaption>
+            <ul class="lejant">
+              <li><i class="l-regl" aria-hidden="true"></i>Regl (temsili 5 gün)</li>
+              <li><i class="l-once" aria-hidden="true"></i>Regl öncesi</li>
+              <li><i class="l-teslim" aria-hidden="true"></i>Paket kapında</li>
+              <li><i class="l-bugun" aria-hidden="true"></i>Bugün</li>
+            </ul>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 ÇEŞİT SEÇİMİ + SEPETE EKLE -->
+  <section class="bolum" id="cesit-sec" aria-labelledby="cesit-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">02 — Çeşidin</p>
+        <h2 id="cesit-baslik">Hangi tat <em>kapına gelsin?</em></h2>
+        <p class="ozet">Üç çeşitten birini seç. Her döngüde bir paket (96 g, 8 sandviç kurabiye) gelir; adedi sepette değiştirebilirsin.</p>
+      </div>
+
+      <div class="abone-izgara" data-abonelik>
+        <figure class="abone-gorsel cesit-limon" id="abone-gorsel">
+          <span class="cesit-serit" aria-hidden="true"></span>
+          <span class="damga dolu">%15 indirim</span>
+          <img id="abone-gorsel-img" src="assets/kurabiye-limon-tarcin.png" width="502" height="502" alt="Limon &amp; Tarçın period. kurabiyesi: arası kremalı iki kurabiye, limon dilimleri, tarçın çubukları ve melisa yaprakları">
+          <figcaption id="abone-gorsel-ad">Limon &amp; Tarçın</figcaption>
+        </figure>
+
+        <div>
+          <fieldset class="secenekler cesit-secenekler">
+            <legend>Abonelik çeşidi</legend>
+            <label class="secenek cesit-secenek cesit-limon">
+              <input type="radio" name="abonelik-cesit" value="limon-tarcin" checked>
+              <img src="assets/kurabiye-limon-tarcin.png" width="502" height="502" alt="">
+              <span><b>Limon &amp; Tarçın</b><small>Melisa · tarçın · limon · zencefil · magnezyum</small></span>
+              <i class="cesit-nokta" aria-hidden="true"></i>
+            </label>
+            <label class="secenek cesit-secenek cesit-bitter">
+              <input type="radio" name="abonelik-cesit" value="bitter-cikolata">
+              <img src="assets/kurabiye-bitter-cikolata.png" width="502" height="502" alt="">
+              <span><b>Bitter Çikolata</b><small>Isırgan otu · aslan pençesi · bitter çikolata · magnezyum</small></span>
+              <i class="cesit-nokta" aria-hidden="true"></i>
+            </label>
+            <label class="secenek cesit-secenek cesit-orman">
+              <input type="radio" name="abonelik-cesit" value="orman-meyveli">
+              <img src="assets/kurabiye-orman-meyveli.png" width="502" height="502" alt="">
+              <span><b>Orman Meyveli</b><small>Rezene · çilek · ahududu · böğürtlen · magnezyum</small></span>
+              <i class="cesit-nokta" aria-hidden="true"></i>
+            </label>
+          </fieldset>
+
+          <p class="abone-fiyat"><strong>75,65 TL</strong> <span>her döngüde · <del>89,00 TL</del><span class="sr"> yerine</span> · %15 abonelik indirimi · kargo ücretsiz</span></p>
+          <p class="ilk-paket" id="ilk-paket" aria-live="polite">İlk paketin tarihini görmek için yukarıdaki <a href="#planla">döngü planına</a> tarihini gir. Planlamak zorunlu değil; aboneliği doğrudan da ekleyebilirsin.</p>
+          <div class="dugmeler">
+            <button class="dugme" type="button" data-abonelik-ekle="">Aboneliği sepete ekle</button>
+            <a class="ok-bag" href="sepet.html">Sepete git</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 NASIL İŞLER -->
+  <section class="bolum zemin-pudra-acik" id="nasil-isler" aria-labelledby="nasil-baslik">
+    <div class="kap">
+      <div class="bolum-bas">
+        <p class="etiket">03 — Nasıl işler</p>
+        <h2 id="nasil-baslik">Üç adım, <em>sonra unut.</em></h2>
+      </div>
+      <ol class="nasil">
+        <li>
+          <span class="nasil-no" aria-hidden="true">01</span>
+          <h3>Döngünü gir</h3>
+          <p>Son başlangıç tarihin ve döngü uzunluğun yeter. Hesap yalnız bu tarayıcıda yapılır; tarihin saklanmaz.</p>
+        </li>
+        <li>
+          <span class="nasil-no" aria-hidden="true">02</span>
+          <h3>Çeşidini seç</h3>
+          <p>Limon &amp; Tarçın, Bitter Çikolata ya da Orman Meyveli. Her döngüde 96 g bir paket, 75,65 TL; çeşidini teslimden 3 gün öncesine kadar değiştirebilirsin.</p>
+        </li>
+        <li>
+          <span class="nasil-no" aria-hidden="true">03</span>
+          <h3>Paket kapında</h3>
+          <p>Her döngüde, tahmini başlangıcından 2–3 gün önce; kargo ücretsiz. İstediğin zaman durdurabilir ya da iptal edebilirsin.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 04 KOŞULLAR -->
+  <section class="bolum" id="kosullar" aria-labelledby="kosul-baslik">
+    <div class="kap dar">
+      <div class="bolum-bas">
+        <p class="etiket">04 — Koşullar</p>
+        <h2 id="kosul-baslik">Açık ve <em>sade.</em></h2>
+        <p class="ozet">Abonelik her döngüde bir paket gönderir; istediğin zaman durdur ya da iptal et.</p>
+      </div>
+      <dl class="kosullar">
+        <div><dt>Fiyat</dt><dd>Her döngüde 75,65 TL: 96 g paketin 89,00 TL’lik fiyatına %15 abonelik indirimi.</dd></div>
+        <div><dt>Kargo</dt><dd>Abonelikte kargo ücretsiz.</dd></div>
+        <div><dt>Teslim zamanı</dt><dd>Paketin, tahmini başlangıçtan 2–3 gün önce kapında olacak biçimde yola çıkar. Döngü tahmini kesin değildir.</dd></div>
+        <div><dt>Çeşit değiştirme</dt><dd>Teslimden 3 gün öncesine kadar.</dd></div>
+        <div><dt>Durdurma ve iptal</dt><dd>İstediğin zaman durdurabilir ya da iptal edebilirsin.</dd></div>
+      </dl>
+      <div class="bolum-son">
+        <a class="ok-bag" href="sss.html">Sık sorulanlar</a>
+        <a class="ok-bag" href="yasal/mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ALT BİLGİ BAŞLA -->
+<footer class="alt">
+  <div class="kap">
+    <div class="alt-izgara">
+      <div>
+        <a class="logo" href="index.html">period.</a>
+        <p class="alt-slogan" lang="en">It’s that time, Have a cookie.</p>
+        <p class="alt-tanim">Regl konforu için magnezyumla zenginleştirilmiş, bitkili fonksiyonel kurabiye.</p>
+      </div>
+      <nav aria-labelledby="alt-alisveris">
+        <h2 id="alt-alisveris">Alışveriş</h2>
+        <ul>
+          <li><a href="index.html#cesitler">Çeşitler</a></li>
+          <li><a href="deneme-kutusu.html">Deneme kutusu</a></li>
+          <li><a href="abonelik.html">Abonelik</a></li>
+          <li><a href="sepet.html">Sepet</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-kurumsal">
+        <h2 id="alt-kurumsal">Kurumsal</h2>
+        <ul>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="sss.html">Sık sorulanlar</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="alt-yasal">
+        <h2 id="alt-yasal">Yasal</h2>
+        <ul>
+          <li><a href="yasal/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="yasal/mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a></li>
+          <li><a href="yasal/on-bilgilendirme.html">Ön Bilgilendirme Formu</a></li>
+          <li><a href="yasal/iade-cayma.html">İade ve Cayma</a></li>
+          <li><a href="yasal/cerez.html">Çerez Politikası</a></li>
+        </ul>
+      </nav>
+      <div class="alt-iletisim">
+        <h2 id="alt-iletisim">İletişim</h2>
+        <address>
+          <ul>
+            <li><a href="mailto:merhaba@periodkurabiye.com.tr">merhaba@<wbr>periodkurabiye.com.tr</a></li>
+            <li><a href="tel:+908500000000">0850 000 00 00</a></li>
+            <li>Instagram: @periodkurabiye</li>
+            <li>Kadıköy, İstanbul</li>
+            <li class="alt-saat">Hafta içi 09.00–18.00</li>
+          </ul>
+        </address>
+      </div>
+    </div>
+    <ul class="alt-guven" aria-label="Alışveriş güvencesi">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg>Güvenli ödeme · 256-bit SSL</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 9.5h4l3 3.5v3.5h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>1 iş günü içinde kargoda</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg>250 TL ve üzeri ücretsiz kargo</li>
+    </ul>
+    <div class="alt-son">
+      <span>© 2026 period. Gıda Ticaret Ltd. Şti. Tüm hakları saklıdır.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SEPET ÇEKMECESİ -->
+<div class="perde" id="sepet-perde" hidden></div>
+<aside class="cekmece" id="sepet-cekmece" role="dialog" aria-modal="true" aria-labelledby="sepet-baslik" hidden>
+  <div class="cekmece-bas">
+    <h2 id="sepet-baslik">Sepetin</h2>
+    <button class="kapat" type="button" data-sepet-kapat aria-label="Sepeti kapat">×</button>
+  </div>
+  <div class="cekmece-govde" data-sepet-liste></div>
+  <div class="cekmece-alt">
+    <div class="ara-toplam"><span>Ara toplam</span><strong data-sepet-ara-toplam>0,00 TL</strong></div>
+    <p class="kucuk">İndirim kodunu sepette ya da ödeme adımında girebilirsin.</p>
+    <div class="dugmeler">
+      <a class="dugme tam" href="odeme.html">Ödemeye geç</a>
+      <a class="dugme ikincil tam" href="sepet.html">Sepeti görüntüle</a>
+    </div>
+  </div>
+</aside>
+
+<div class="sr" aria-live="polite" id="duyuru"></div>
+<!-- ALT BİLGİ BİTİR -->
+
+<script src="js/period.js"></script>
+<script>
+/* abonelik.html — sayfaya özgü: ?cesit= parametresi, seçili çeşit görseli, "ilk paket" satırı.
+   Sepet ve planlayıcı period.js'tedir (data-abonelik-ekle, form[data-planlayici]). Tarih saklanmaz. */
+(function () {
+  'use strict';
+  var P = window.PERIOD;
+  var kap = document.querySelector('[data-abonelik]');
+  var radyolar = Array.prototype.slice.call(kap.querySelectorAll('input[name="abonelik-cesit"]'));
+  var fig = document.getElementById('abone-gorsel');
+  var img = document.getElementById('abone-gorsel-img');
+  var ad = document.getElementById('abone-gorsel-ad');
+
+  function gorselGuncelle() {
+    var secili = kap.querySelector('input[name="abonelik-cesit"]:checked');
+    var u = secili && P.urun(secili.value);
+    if (!u) return;
+    img.src = u.gorsel;            /* sayfa kökte: göreli yol doğrudan çalışır */
+    img.alt = u.gorselAlt;
+    ad.textContent = u.ad;
+    fig.className = 'abone-gorsel ' + u.vurguSinifi;
+  }
+
+  /* ?cesit=limon-tarcin|bitter-cikolata|orman-meyveli → o çeşit seçili gelir */
+  var istenen = null;
+  try { istenen = new URLSearchParams(window.location.search).get('cesit'); } catch (e) { istenen = null; }
+  if (istenen && P.cesitler.indexOf(istenen) >= 0) {
+    radyolar.forEach(function (r) { r.checked = r.value === istenen; });
+  }
+  radyolar.forEach(function (r) { r.addEventListener('change', gorselGuncelle); });
+  gorselGuncelle();
+
+  /* Planlayıcıdan gelen sonuçla "ilk paket" satırı (yalnız ekranda; saklanmaz, sepete yazılmaz) */
+  var form = document.getElementById('abone-plan');
+  var ilk = document.getElementById('ilk-paket');
+  var ilkMetin = ilk.innerHTML;
+  var sonuc = null;
+  var sonrakiAlan = form.querySelector('[data-p-sonraki]');
+  function guncelle() {
+    /* Planlayıcı hata ya da boş durumda sonucu "—" yapar; o zaman ilk metne dön */
+    if (!sonuc || !sonrakiAlan || sonrakiAlan.textContent === '—') { ilk.innerHTML = ilkMetin; return; }
+    var bas = sonuc.gecti ? sonuc.ilkTeslimBas : sonuc.teslimBas;
+    var son = sonuc.gecti ? sonuc.ilkTeslimSon : sonuc.teslimSon;
+    ilk.textContent = '';
+    ilk.appendChild(document.createTextNode('Planına göre ilk paketin önerilen teslim günleri: '));
+    var s = document.createElement('strong'); s.textContent = P.tarih.aralikYaz(bas, son);
+    ilk.appendChild(s);
+    ilk.appendChild(document.createTextNode(' (tahmini).'));
+  }
+  /* Planlayıcı hesapladıktan sonra çiz (olay bittikten sonra) */
+  ['input', 'change', 'submit'].forEach(function (t) {
+    form.addEventListener(t, function () { window.setTimeout(guncelle, 0); }, true);
+  });
+  form.addEventListener('period:dongu', function (e) { sonuc = e.detail; });
+})();
+</script>
+</body>
+</html>
