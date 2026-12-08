@@ -35,7 +35,7 @@
       id: 'limon-tarcin', tur: 'cesit', no: '01', ad: 'Limon & Tarçın',
       fiyat: 8900, gram: 96, paketSayisi: 1,
       gorsel: 'assets/kurabiye-limon-tarcin.png',
-      gorselAlt: 'Limon & Tarçın period. kurabiyesi: arası kremalı iki kurabiye, limon dilimleri, tarçın çubukları ve melisa yaprakları',
+      gorselAlt: 'Limon & Tarçın period. kurabiyesi: arası kremalı üç kurabiye, limon dilimi, zencefil kökü, tarçın çubuğu ve kurutulmuş yapraklar',
       icerik: ['Melisa', 'Tarçın', 'Limon', 'Zencefil', 'Magnezyum'],
       sayfa: 'cesitler/limon-tarcin.html', vurguSinifi: 'cesit-limon'
     },
@@ -43,7 +43,7 @@
       id: 'bitter-cikolata', tur: 'cesit', no: '02', ad: 'Bitter Çikolata',
       fiyat: 8900, gram: 96, paketSayisi: 1,
       gorsel: 'assets/kurabiye-bitter-cikolata.png',
-      gorselAlt: 'Bitter Çikolata period. kurabiyesi: koyu renkli iki kurabiye, çikolata parçaları, ısırgan otu yaprakları ve sarı çiçekler',
+      gorselAlt: 'Bitter Çikolata period. kurabiyesi: arası çikolata kremalı üç koyu kurabiye, bitter çikolata parçaları, ısırgan otu yaprakları ve sarı çiçekler',
       icerik: ['Isırgan otu', 'Aslan pençesi', 'Bitter çikolata', 'Magnezyum'],
       sayfa: 'cesitler/bitter-cikolata.html', vurguSinifi: 'cesit-bitter'
     },
@@ -51,7 +51,7 @@
       id: 'orman-meyveli', tur: 'cesit', no: '03', ad: 'Orman Meyveli',
       fiyat: 8900, gram: 96, paketSayisi: 1,
       gorsel: 'assets/kurabiye-orman-meyveli.png',
-      gorselAlt: 'Orman Meyveli period. kurabiyesi: kırmızımsı iki kurabiye, arasında krema; çilek, ahududu, böğürtlen ve rezene dalları',
+      gorselAlt: 'Orman Meyveli period. kurabiyesi: arası meyve dolgulu üç açık renk kurabiye; çilek, ahududu, böğürtlen ve rezene tohumları',
       icerik: ['Rezene', 'Çilek', 'Ahududu', 'Böğürtlen', 'Magnezyum'],
       sayfa: 'cesitler/orman-meyveli.html', vurguSinifi: 'cesit-orman'
     },
